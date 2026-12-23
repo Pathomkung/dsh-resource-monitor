@@ -1,0 +1,3 @@
+- insert:
+    - id: resource-monitor
+      name: '@local/dsh-resource-monitor'

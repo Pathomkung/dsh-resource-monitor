@@ -1,0 +1,24 @@
+{
+  "name": "@local/dsh-resource-monitor",
+  "version": "1.2.1",
+  "private": true,
+  "description": "Monitor CPU, RAM, NVIDIA GPU and VRAM, and switch between disks in the DSH sidebar on this computer or a Linux Remote SSH profile.",
+  "type": "module",
+  "engines": { "dsh": "^0.3.0-rc.4", "node": ">=20" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "scripts": { "test": "node --test monitor.test.js" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar", "@deepseek-ai/dsh-client-locale"]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Resource monitor",
+    "description": "See CPU, RAM and disk usage above More in the sidebar. Click the dots below Disk to switch drives. With nvidia-smi, each NVIDIA GPU shows a 60-second graph and VRAM usage. Select This computer or a saved Linux profile from Remote SSH. Pause or collapse to stop sampling."
+  }
+}
