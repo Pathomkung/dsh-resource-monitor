@@ -1,7 +1,8 @@
 {
   "name": "@local/dsh-resource-monitor",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "private": true,
+  "license": "MIT",
   "description": "Monitor CPU, RAM, NVIDIA GPU and VRAM, and switch between disks in the DSH sidebar on this computer or a Linux Remote SSH profile.",
   "type": "module",
   "engines": { "dsh": "^0.3.0-rc.4", "node": ">=20" },
@@ -11,7 +12,7 @@
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
-  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.th.md", "docs/resource-monitor.png", "LICENSE"],
   "scripts": { "test": "node --test monitor.test.js" },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
